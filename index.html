@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SurikKun - Game Skins</title>
+    <meta name="description" content="SurikKun - Kho skin game">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container nav">
+
+        <a href="#" class="logo">
+            <span class="logo-icon">S</span>
+            <span>Surik<span>Kun</span></span>
+        </a>
+
+        <nav>
+            <a href="#home">Trang chủ</a>
+            <a href="#games">Game</a>
+            <a href="#skins">Skin</a>
+        </nav>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </div>
+</header>
+
+
+<main>
+
+<section id="home" class="hero">
+    <div class="container hero-content">
+
+        <div class="hero-text">
+            <div class="badge">🔥 SURIKKUN WEBSITE</div>
+
+            <h1>
+                KHO SKIN GAME
+                <span>SIÊU ĐẸP</span>
+            </h1>
+
+            <p>
+                Khám phá những bộ skin, mod và tài nguyên game
+                được cập nhật trên SurikKun.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#skins" class="btn primary">
+                    Xem Skin
+                </a>
+
+                <a href="#games" class="btn secondary">
+                    Danh mục Game
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="hero-card-glow"></div>
+            <div class="hero-logo">S</div>
+            <h2>SurikKun</h2>
+            <p>Game Skin Hub</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="search-section">
+    <div class="container">
+
+        <div class="search-box">
+            <span>🔎</span>
+            <input
+                id="searchInput"
+                type="text"
+                placeholder="Tìm kiếm skin..."
+                oninput="searchSkins()"
+            >
+        </div>
+
+    </div>
+</section>
+
+
+<section id="games" class="section">
+    <div class="container">
+
+        <div class="section-title">
+            <div>
+                <p class="small-title">DANH MỤC</p>
+                <h2>Game</h2>
+            </div>
+        </div>
+
+        <div class="game-grid">
+
+            <button class="game-card active" onclick="filterGame('all', this)">
+                <div class="game-icon">🎮</div>
+                <div>
+                    <strong>Tất cả</strong>
+                    <small>Toàn bộ skin</small>
+                </div>
+            </button>
+
+            <button class="game-card" onclick="filterGame('freefire', this)">
+                <div class="game-icon">🔥</div>
+                <div>
+                    <strong>Free Fire</strong>
+                    <small>Skin & tài nguyên</small>
+                </div>
+            </button>
+
+            <button class="game-card" onclick="filterGame('lienquan', this)">
+                <div class="game-icon">⚔️</div>
+                <div>
+                    <strong>Liên Quân</strong>
+                    <small>Skin game</small>
+                </div>
+            </button>
+
+            <button class="game-card" onclick="filterGame('other', this)">
+                <div class="game-icon">⭐</div>
+                <div>
+                    <strong>Khác</strong>
+                    <small>Game khác</small>
+                </div>
+            </button>
+
+        </div>
+
+    </div>
+</section>
+
+
+<section id="skins" class="section skins-section">
+    <div class="container">
+
+        <div class="section-title">
+            <div>
+                <p class="small-title">MỚI NHẤT</p>
+                <h2>Skin mới</h2>
+            </div>
+
+            <span id="resultCount">6 kết quả</span>
+        </div>
+
+
+        <div id="skinGrid" class="skin-grid">
+
+            <!-- SKIN 1 -->
+            <article
+                class="skin-card"
+                data-game="freefire"
+                data-name="Skin Free Fire Neon"
+            >
+
+                <div class="skin-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80"
+                        alt="Skin Free Fire"
+                    >
+
+                    <span class="version">V1.0</span>
+                </div>
+
+                <div class="skin-info">
+                    <span class="category">FREE FIRE</span>
+
+                    <h3>Neon Warrior</h3>
+
+                    <p>Skin game • Android / iOS</p>
+
+                    <button
+                        class="download"
+                        onclick="showDownload('Neon Warrior')"
+                    >
+                        Xem chi tiết
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- SKIN 2 -->
+            <article
+                class="skin-card"
+                data-game="freefire"
+                data-name="Skin Cyber Hunter"
+            >
+
+                <div class="skin-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80"
+                        alt="Cyber Hunter"
+                    >
+
+                    <span class="version">V2.1</span>
+                </div>
+
+                <div class="skin-info">
+                    <span class="category">FREE FIRE</span>
+
+                    <h3>Cyber Hunter</h3>
+
+                    <p>Skin game • Android / iOS</p>
+
+                    <button
+                        class="download"
+                        onclick="showDownload('Cyber Hunter')"
+                    >
+                        Xem chi tiết
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- SKIN 3 -->
+            <article
+                class="skin-card"
+                data-game="lienquan"
+                data-name="Liên Quân Warrior"
+            >
+
+                <div class="skin-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?auto=format&fit=crop&w=800&q=80"
+                        alt="Liên Quân"
+                    >
+
+                    <span class="version">V3.0</span>
+                </div>
+
+                <div class="skin-info">
+                    <span class="category">LIÊN QUÂN</span>
+
+                    <h3>Warrior</h3>
+
+                    <p>Skin game • Android / iOS</p>
+
+                    <button
+                        class="download"
+                        onclick="showDownload('Warrior')"
+                    >
+                        Xem chi tiết
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- SKIN 4 -->
+            <article
+                class="skin-card"
+                data-game="freefire"
+                data-name="Shadow Assassin"
+            >
+
+                <div class="skin-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80"
+                        alt="Shadow Assassin"
+                    >
+
+                    <span class="version">V4.2</span>
+                </div>
+
+                <div class="skin-info">
+                    <span class="category">FREE FIRE</span>
+
+                    <h3>Shadow Assassin</h3>
+
+                    <p>Skin game • Android / iOS</p>
+
+                    <button
+                        class="download"
+                        onclick="showDownload('Shadow Assassin')"
+                    >
+                        Xem chi tiết
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- SKIN 5 -->
+            <article
+                class="skin-card"
+                data-game="lienquan"
+                data-name="Dragon Knight"
+            >
+
+                <div class="skin-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=800&q=80"
+                        alt="Dragon Knight"
+                    >
+
+                    <span class="version">V5.0</span>
+                </div>
+
+                <div class="skin-info">
+                    <span class="category">LIÊN QUÂN</span>
+
+                    <h3>Dragon Knight</h3>
+
+                    <p>Skin game • Android / iOS</p>
+
+                    <button
+                        class="download"
+                        onclick="showDownload('Dragon Knight')"
+                    >
+                        Xem chi tiết
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- SKIN 6 -->
+            <article
+                class="skin-card"
+                data-game="other"
+                data-name="Galaxy Hero"
+            >
+
+                <div class="skin-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=800&q=80"
+                        alt="Galaxy Hero"
+                    >
+
+                    <span class="version">V6.0</span>
+                </div>
+
+                <div class="skin-info">
+                    <span class="category">OTHER</span>
+
+                    <h3>Galaxy Hero</h3>
+
+                    <p>Game resources</p>
+
+                    <button
+                        class="download"
+                        onclick="showDownload('Galaxy Hero')"
+                    >
+                        Xem chi tiết
+                    </button>
+                </div>
+
+            </article>
+
+        </div>
+
+        <div id="noResult" class="no-result">
+            Không tìm thấy skin nào.
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+
+<footer>
+    <div class="container footer">
+
+        <div>
+            <div class="logo">
+                <span class="logo-icon">S</span>
+                <span>Surik<span>Kun</span></span>
+            </div>
+
+            <p>Game Skin Hub của SurikKun.</p>
+        </div>
+
+        <div class="copyright">
+            © 2026 SurikKun. All rights reserved.
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- POPUP -->
+
+<div id="modal" class="modal">
+
+    <div class="modal-content">
+
+        <button class="close" onclick="closeModal()">×</button>
+
+        <div class="modal-icon">⬇️</div>
+
+        <h2 id="modalTitle">Skin</h2>
+
+        <p>
+            Bạn có thể thay đường dẫn bên dưới
+            bằng link tải skin của mình.
+        </p>
+
+        <a
+            id="downloadLink"
+            href="#"
+            class="btn primary modal-btn"
+            target="_blank"
+        >
+            Tải xuống
+        </a>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
